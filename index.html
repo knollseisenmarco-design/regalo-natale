@@ -33,7 +33,7 @@
 (function(){
   const btn=document.getElementById('openBtn'), msg=document.getElementById('msg'), gift=document.getElementById('gift');
   btn.addEventListener('click',function(){
-    const now=new Date();
+    const now=new Date(2026,11,24,10,0,0);
     const unlock=new Date(now.getFullYear(),11,24,0,0,0);
     if(now>=unlock){
       msg.innerHTML='✨ È arrivato il momento. Buon Natale! ✨';
